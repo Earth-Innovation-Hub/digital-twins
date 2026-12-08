@@ -1,5 +1,7 @@
 # digital-twins
 
+> **This repository has moved to [DREAMS-lab/digital-twins](https://github.com/DREAMS-lab/digital-twins).** This copy is archived and read-only; all branches and history are there.
+
 PX4 Gazebo SITL vehicle packs for the Earth Innovation Hub / DREAMS Lab digital twins.
 
 Each vehicle folder is what must be installed into a twin container so an image
